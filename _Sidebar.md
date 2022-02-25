@@ -13,4 +13,4 @@
 > - [Load a Mod Preset](https://github.com/RyanWalpoleEnterprises/Stardew-Valley/wiki/How-To:-Load-Mod-Presets)
 
 > **Modpack Management**
-> - [Automatic Modpack Installer]()
+> - [Automatic Modpack Installer](https://github.com/RyanWalpoleEnterprises/Stardew-Valley/wiki/How-To:-Automatic-Modpack-Installer)
