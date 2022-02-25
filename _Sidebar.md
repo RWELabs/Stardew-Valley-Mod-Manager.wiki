@@ -1,11 +1,3 @@
-<ul>
-  <li>Guides and How-To
-    <ul>
-      <li>Add and Remove Mods</li>
-      <li>Enable and Disable Mods</li>
-      <li>Install a Modpack</li>
-      <li>Create a Mod Preset</li>
-      <li>Load Mod Presets</li>
-    </ul>
-</li>
-</ul>
+#### Guides and How-To
+- [Add/Install a Mod](https://github.com/RyanWalpoleEnterprises/Stardew-Valley/wiki/How-To:-Add-and-Remove-Mods#adding-mods)
+- [Remove/Delete a Mod](https://github.com/RyanWalpoleEnterprises/Stardew-Valley/wiki/How-To:-Add-and-Remove-Mods#removing-mods)
