@@ -1,8 +1,8 @@
 ### Guides and How-To
 
 > **Setup and Configuration**
-> - [Downloading Stardew Valley Mod Manager]()
-> - [Setting Up Stardew Valley Mod Manager]()
+> - [Downloading Stardew Valley Mod Manager](https://github.com/RyanWalpoleEnterprises/Stardew-Valley/wiki/How-To:-Downloading-Stardew-Valley-Mod-Manager)
+> - [Setting Up Stardew Valley Mod Manager](https://github.com/RyanWalpoleEnterprises/Stardew-Valley/wiki/How-To:-Setting-Up-Stardew-Valley-Mod-Manager)
 
 > **Mod Management**
 > - [Add/Install a Mod](https://github.com/RyanWalpoleEnterprises/Stardew-Valley/wiki/How-To:-Add-and-Remove-Mods#adding-mods)
