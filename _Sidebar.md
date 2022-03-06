@@ -13,7 +13,7 @@
 > - [Load a Mod Preset](https://github.com/RyanWalpoleEnterprises/Stardew-Valley/wiki/How-To:-Load-Mod-Presets)
 
 > **Game Save Management**
-> - [Creating a Backup of a Game Save](https://github.com/RyanWalpoleEnterprises/Stardew-Valley-Mod-Manager/wiki/How-To:-Creating-a-backup-of-my-game-saves)
+> - [Creating a Backup of a Game Save](https://github.com/RyanWalpoleEnterprises/Stardew-Valley-Mod-Manager/wiki/How-To:-Create-a-Game-Save-Backup)
 > - [Delete a Game Save](https://github.com/RyanWalpoleEnterprises/Stardew-Valley-Mod-Manager/wiki/How-To:-Deleting-a-game-save)
 
 > **Modpack Management**
