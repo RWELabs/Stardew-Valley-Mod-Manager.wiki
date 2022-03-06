@@ -1,6 +1,6 @@
 <a href="#"><img src="#">
 
-## Creating a backup of my game saves
+## Create a Game Save Backup
 As of Stardew Valley Mod Manager v220302, we've introduced a new "Game Save Management" tab to the main dashboard. You can use this new tab to access the brand new Backup feature that is built right into the Stardew Valley Mod Manager.
 
 ### Creating a Backup
