@@ -1,4 +1,4 @@
-<a href="#"><img src="https://github.com/RyanWalpoleEnterprises/Stardew-Valley/blob/main/web/Head_Setup.png?raw=true?raw=true">
+<a href="#"><img src="https://github.com/RyanWalpoleEnterprises/Stardew-Valley/blob/release-stable/web/Head_Setup.png?raw=true?raw=true">
 
 ## Download and Install Stardew Valley Mod Manager
 Downloading and Installing Stardew Valley Mod Manager is made simple and easy. It's the normal Windows application setup process you're used to.
