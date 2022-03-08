@@ -1,4 +1,4 @@
-<a href="#"><img src="https://github.com/RyanWalpoleEnterprises/Stardew-Valley/blob/220203/web/Head_Mods.png?raw=true">
+<a href="#"><img src="https://github.com/RyanWalpoleEnterprises/Stardew-Valley/blob/main/web/Head_Mods.png?raw=true">
 
 ## Enable and Disable Mods
 Stardew Valley Mod Manager has the ability to not add and remove mods but also to enable and disable mods. This can be helpful if you have multiple saves that utilise different mods. Rather than having to uninstall and re-install mods to swap between your saves, you can simply select and disable the mods that you don't wish to play with and enable any that you do. There's also the ability to load and save presets - so you can load a mod configuration with a few clicks.
