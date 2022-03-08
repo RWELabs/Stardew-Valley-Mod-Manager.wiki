@@ -1,5 +1,5 @@
 <img src=
-"https://github.com/RyanWalpoleEnterprises/Stardew-Valley/blob/220301/web/SDVMM_Logo.png?raw=true"
+"https://github.com/RyanWalpoleEnterprises/Stardew-Valley/blob/main/web/SDVMM_Logo.png?raw=true"
 height= "400px">
 
 <br>
