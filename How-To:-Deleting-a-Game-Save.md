@@ -1,4 +1,4 @@
-<a href="#"><img src="#">
+<img src="https://user-images.githubusercontent.com/69621127/157148912-550462ad-f191-4a6d-b07e-4ef96ea41dad.png" width=900px>
 
 ## Deleting a game save file
 As of Stardew Valley Mod Manager v220302, we've introduced a new "Game Save Management" tab to the main dashboard. You can use this new tab to delete a farm from your game saves list. This will remove it from within the game, which is notorious for sometimes taking a long time (and freezing) when a farm is in the process of being deleted.
