@@ -1,4 +1,4 @@
-<a href="#"><img src="https://github.com/RyanWalpoleEnterprises/Stardew-Valley/blob/main/web/Head_Modpacks.png">
+<a href="#"><img src="https://github.com/RyanWalpoleEnterprises/Stardew-Valley/blob/release-stable/web/Head_Modpacks.png">
 
 ## Issues: Automatic Modpack Installer
 The Stardew Valley Mod Manager comes with a built in modpack installer that can be used to install mods, check your SMAPI version meets the minimum requirement and create a preset for the modpack that allows you to enable just those mods with just a few clicks. It's intuitive, useful and most of all - easy to use. Please find a list of possible issues below:
