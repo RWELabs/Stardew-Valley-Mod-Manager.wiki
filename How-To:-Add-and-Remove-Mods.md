@@ -1,4 +1,4 @@
-<a href="#"><img src="https://github.com/RyanWalpoleEnterprises/Stardew-Valley/blob/220203/web/Head_Mods.png?raw=true">
+<a href="#"><img src="https://github.com/RyanWalpoleEnterprises/Stardew-Valley/blob/main/web/Head_Mods.png?raw=true">
 
 ## Add and Remove Mods
 The primary function of the Stardew Valley Mod Manager is to enhance and humanise the experience of managing mods for Stardew Valley. Part of that experience - arguably the most important part of the experience - is the adding and removal of mods in the first place. The Stardew Valley Mod Manager is designed to make it easier; no longer requiring users to deal with heavy mod loaders designed for heavier games and no longer requiring users to go through folder hierarchies.
@@ -13,17 +13,17 @@ The process of adding a new mod is simple with the Stardew Valley Mod Manager. I
 
 1. To get started, open the application. If you have configured the application and set it up correctly, you should see a screen similar to this:
 
-<img src="https://github.com/RyanWalpoleEnterprises/Stardew-Valley/blob/220203/web/SS_Application_Home.png?raw=true" height="300px">
+<img src="https://github.com/RyanWalpoleEnterprises/Stardew-Valley/blob/main/web/SS_Application_Home.png?raw=true" height="300px">
 
 
 2. Click on the "Add New Mod" button
 
-<img src="https://github.com/RyanWalpoleEnterprises/Stardew-Valley/blob/220203/web/SS_AddMod.png?raw=true">
+<img src="https://github.com/RyanWalpoleEnterprises/Stardew-Valley/blob/main/web/SS_AddMod.png?raw=true">
 
 
 3. Select the ZIP file that contains your mod and click "Open"
 
-<img src="https://github.com/RyanWalpoleEnterprises/Stardew-Valley/blob/220203/web/SS_Application_SelectMod.png?raw=true" height="300px">
+<img src="https://github.com/RyanWalpoleEnterprises/Stardew-Valley/blob/main/web/SS_Application_SelectMod.png?raw=true" height="300px">
 
 
 4. That's it! The mod will be added. By default it will be added to the "Disabled Mod" section. From here, you can enable it and begin using it in your game. It's that simple.
@@ -43,4 +43,4 @@ The process of removing a new mod is simple with the Stardew Valley Mod Manager.
 3. Once the mod you wish to remove is in the "Disabled Mods" list, simply click on it so the mod is highlighted.
 4. Press the "Delete Mod" button.
 
-<img src="https://github.com/RyanWalpoleEnterprises/Stardew-Valley/blob/220203/web/SS_DeleteMod.png?raw=true">
+<img src="https://github.com/RyanWalpoleEnterprises/Stardew-Valley/blob/main/web/SS_DeleteMod.png?raw=true">
