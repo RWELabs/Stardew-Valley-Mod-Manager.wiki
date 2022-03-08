@@ -1,4 +1,4 @@
-<a href="#"><img src="https://github.com/RyanWalpoleEnterprises/Stardew-Valley/blob/main/web/Head_Setup.png?raw=true?raw=true">
+<a href="#"><img src="https://github.com/RyanWalpoleEnterprises/Stardew-Valley/blob/release-stable/web/Head_Setup.png?raw=true?raw=true">
 
 ## Issues: Stardew Valley Mod Manager
 Stardew Valley Mod Manager can occasionally suffer from some bugs and issues. You can find some information regarding known issues that we've found and resolved here.
