@@ -7,6 +7,7 @@
 
 > **Mod Management**
 > - [Add/Install a Mod](https://github.com/RyanWalpoleEnterprises/Stardew-Valley/wiki/How-To:-Add-and-Remove-Mods#adding-mods)
+> - [Check Updates for Mods (Beta)](https://github.com/RyanWalpoleEnterprises/Stardew-Valley-Mod-Manager/wiki/How-To:-Check-a-Mod-for-Updates-(Beta))
 > - [Remove/Delete a Mod](https://github.com/RyanWalpoleEnterprises/Stardew-Valley/wiki/How-To:-Add-and-Remove-Mods#removing-mods)
 > - [Enable a Mod](https://github.com/RyanWalpoleEnterprises/Stardew-Valley/wiki/How-To:-Enable-and-Disable-Mods#enabling-mods)
 > - [Disable a Mod](https://github.com/RyanWalpoleEnterprises/Stardew-Valley/wiki/How-To:-Enable-and-Disable-Mods#disabling-mods)
