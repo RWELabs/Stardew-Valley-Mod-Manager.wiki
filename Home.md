@@ -1,7 +1,7 @@
-<img src=
+<p align="center"><img src=
 "https://github.com/RyanWalpoleEnterprises/Stardew-Valley/blob/release-stable/web/SDVMM_Logo.png?raw=true"
-height= "400px">
-
+height= "300px">
+</p>
 <br>
 
 # Stardew Valley Mod Manager
