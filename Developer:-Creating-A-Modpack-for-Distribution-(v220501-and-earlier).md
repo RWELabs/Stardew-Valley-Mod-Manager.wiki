@@ -1,10 +1,12 @@
 <img src="https://raw.githubusercontent.com/RWELabs/Stardew-Valley-Mod-Manager/release-stable/web/Head_Developer.png" width="500">
 
 ## Creating a Modpack for Distribution
+#### Important!
+Please note that with v220502, we've changed the way that modpacks work. For more information, see [this article.](https://github.com/RWELabs/Stardew-Valley-Mod-Manager/wiki/Developer%3A-Creating-A-Modpack-for-Distribution)
 #### Pre-Requisites
 In order for you to create a modpack, please make sure:
 
-* You are running Stardew Valley Mod Manager version 220402 or later. This is the first version to come with the bundled tools to create an SDVMP file.
+* You are running Stardew Valley Mod Manager version 220402, 220501L or 220501. This is the first version to come with the bundled tools to create an SDVMP file.
 * You have a ZIP archive that includes all of the mods you wish to bundle together. They should each be in their individual folders within the archive.
 * A place to host your ZIP file. This could be OneDrive, Dropbox, Google Drive or another type of web hosting.
 * If you wish to have a preset created based on your modpack, create a preset yourself and upload it also.
