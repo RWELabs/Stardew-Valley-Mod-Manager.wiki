@@ -6,5 +6,5 @@ height= "300px">
 
 # Documentation Has Moved!
 
-### Where do I find documentation??
+### Where do I find documentation?
 This page is now available on our brand new documentation website. [Check it out!](https://rwe-labs.gitbook.io/sdvmm/).
